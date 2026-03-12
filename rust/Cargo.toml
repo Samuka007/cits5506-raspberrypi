@@ -1,0 +1,21 @@
+[workspace]
+resolver = "2"
+members = [
+  "blink-basic-gp17",
+  "blink-gp17",
+  "distance-hcsr04-gp4-gp17",
+  "reaction-game-gp17-gp4",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+
+[workspace.dependencies]
+anyhow = "1"
+embedded-hal = "1"
+gpio-cdev = "0.6"
+linux-embedded-hal = { version = "0.4", default-features = false, features = [
+  "gpio_cdev",
+] }
+rand = "0.8"

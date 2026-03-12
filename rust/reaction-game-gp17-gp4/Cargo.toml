@@ -1,0 +1,11 @@
+[package]
+name = "reaction-game-gp17-gp4"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+embedded-hal.workspace = true
+gpio-cdev.workspace = true
+linux-embedded-hal.workspace = true
+rand.workspace = true

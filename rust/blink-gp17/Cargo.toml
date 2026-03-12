@@ -1,0 +1,10 @@
+[package]
+name = "blink-gp17"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+embedded-hal.workspace = true
+gpio-cdev.workspace = true
+linux-embedded-hal.workspace = true
